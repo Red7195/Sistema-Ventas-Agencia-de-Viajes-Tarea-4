@@ -1,0 +1,15 @@
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\obj\Debug\Sistema de Agencia de Viajes.csproj.AssemblyReference.cache
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\obj\Debug\Sistema_de_Agencia_de_Viajes.Properties.Resources.resources
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\obj\Debug\Sistema de Agencia de Viajes.csproj.GenerateResource.cache
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\obj\Debug\Sistema de Agencia de Viajes.csproj.CoreCompileInputs.cache
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\bin\Debug\Sistema de Agencia de Viajes.exe.config
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\bin\Debug\Sistema de Agencia de Viajes.exe
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\bin\Debug\Sistema de Agencia de Viajes.pdb
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\obj\Debug\Sistema de Agencia de Viajes.exe
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\obj\Debug\Sistema de Agencia de Viajes.pdb
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\obj\Debug\Sistema_de_Agencia_de_Viajes.Aplicacion.FormAgenciaViajes.resources
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\obj\Debug\Sistema_de_Agencia_de_Viajes.Aplicacion.FormAgregarPasaje.resources
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\obj\Debug\Sistema_de_Agencia_de_Viajes.Aplicacion.FormConsultaPasaje.resources
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\obj\Debug\Sistema_de_Agencia_de_Viajes.Aplicacion.FormActualizarEstadoPasaje.resources
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\obj\Debug\Sistema_de_Agencia_de_Viajes.Aplicacion.FormTodosLosPasajes.resources
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\Sistema de Agencia de Viajes\obj\Debug\Sistema_de_Agencia_de_Viajes.Aplicacion.FormMostrarVentasYCantidad.resources

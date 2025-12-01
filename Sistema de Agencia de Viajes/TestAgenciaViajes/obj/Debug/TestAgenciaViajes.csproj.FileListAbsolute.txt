@@ -1,0 +1,7 @@
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\TestAgenciaViajes\bin\Debug\TestAgenciaViajes.exe.config
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\TestAgenciaViajes\bin\Debug\TestAgenciaViajes.exe
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\TestAgenciaViajes\bin\Debug\TestAgenciaViajes.pdb
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\TestAgenciaViajes\obj\Debug\TestAgenciaViajes.csproj.AssemblyReference.cache
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\TestAgenciaViajes\obj\Debug\TestAgenciaViajes.csproj.CoreCompileInputs.cache
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\TestAgenciaViajes\obj\Debug\TestAgenciaViajes.exe
+C:\Users\PcGamer\Downloads\Sistema de Agencia de Viajes\TestAgenciaViajes\obj\Debug\TestAgenciaViajes.pdb

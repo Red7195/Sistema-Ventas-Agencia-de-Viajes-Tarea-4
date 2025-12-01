@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{58257FC1-40D0-4E85-ACD1-2B5A2AE9F7D8}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Sistema_de_Agencia_de_Viajes</RootNamespace>
+    <AssemblyName>Sistema de Agencia de Viajes</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Aplicacion\FormActualizarEstadoPasaje.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Aplicacion\FormActualizarEstadoPasaje.Designer.cs">
+      <DependentUpon>FormActualizarEstadoPasaje.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Aplicacion\FormAgenciaViajes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Aplicacion\FormAgenciaViajes.Designer.cs">
+      <DependentUpon>FormAgenciaViajes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Aplicacion\FormAgregarPasaje.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Aplicacion\FormAgregarPasaje.Designer.cs">
+      <DependentUpon>FormAgregarPasaje.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Aplicacion\FormConsultaPasaje.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Aplicacion\FormConsultaPasaje.Designer.cs">
+      <DependentUpon>FormConsultaPasaje.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Aplicacion\FormMostrarVentasYCantidad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Aplicacion\FormMostrarVentasYCantidad.Designer.cs">
+      <DependentUpon>FormMostrarVentasYCantidad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Aplicacion\FormTodosLosPasajes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Aplicacion\FormTodosLosPasajes.Designer.cs">
+      <DependentUpon>FormTodosLosPasajes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Libreria\ADOVentasAgencia.cs" />
+    <Compile Include="Libreria\CantidadVentas.cs" />
+    <Compile Include="Libreria\IngresosVentas.cs" />
+    <Compile Include="Libreria\I_ADOVentasAgencia.cs" />
+    <Compile Include="Libreria\Pasaje.cs" />
+    <Compile Include="Libreria\ValidaDatos.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Aplicacion\FormActualizarEstadoPasaje.resx">
+      <DependentUpon>FormActualizarEstadoPasaje.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Aplicacion\FormAgenciaViajes.resx">
+      <DependentUpon>FormAgenciaViajes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Aplicacion\FormAgregarPasaje.resx">
+      <DependentUpon>FormAgregarPasaje.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Aplicacion\FormConsultaPasaje.resx">
+      <DependentUpon>FormConsultaPasaje.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Aplicacion\FormMostrarVentasYCantidad.resx">
+      <DependentUpon>FormMostrarVentasYCantidad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Aplicacion\FormTodosLosPasajes.resx">
+      <DependentUpon>FormTodosLosPasajes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
